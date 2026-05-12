@@ -1,4 +1,6 @@
 x = 1
 if input("Joe eh gay? (s/n)") == "s":
-    x = 0
+    print("Joe eh gay")
+else:
+    print("Joe nao eh gay")
 print(x)
